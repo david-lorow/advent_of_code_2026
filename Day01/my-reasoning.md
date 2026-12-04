@@ -1,5 +1,7 @@
 # My Solution
 
+Part 1:
+
 For whatever reason I misread the task as multiply
 the three greatest values together but then I reread the task
 after writing a little algorithm for sorting the three greatest
@@ -48,4 +50,11 @@ value and ID, I left the flag in there from my original sketch but
 I'm sure the algo would work all the same without the bigThree 
 matrix having a column of flags. I also removed the debugging 
 comments since the first commit. I'm sure this code is terrible
-in comparison to the optimal design but that's my solution. 
+in comparison to the optimal design but that's my solution.
+
+## Part 2:
+
+So I quickly reversed my algo. Then, just to be safe, like I did for 
+part one I checked my code against the example given my the Advent of
+Code website... and my code did not output their results. Yet, 
+running the code on the actual input from the puzzle did work. Very odd. 
