@@ -25,7 +25,7 @@ int main(void) {
 
   int bigThree[3][3] = {{1000, 0, 0}, {1000, 0, 0}, {1000, 0, 0}};
 
-  for (int i = 0; i < greatest; i++) {
+  for (int i = 0; i <= greatest; i++) {
     if (freq_arr[i] == 0)
       continue;
     // printf("Number being sent:\nID: %d, freq: %d\n", i, freq_arr[i]);

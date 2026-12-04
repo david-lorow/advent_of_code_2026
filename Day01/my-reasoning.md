@@ -57,4 +57,7 @@ in comparison to the optimal design but that's my solution.
 So I quickly reversed my algo. Then, just to be safe, like I did for 
 part one I checked my code against the example given my the Advent of
 Code website... and my code did not output their results. Yet, 
-running the code on the actual input from the puzzle did work. Very odd. 
+running the code on the actual input from the puzzle did work. Very odd.
+
+I asked AI... it's cause I'm not actually going to the highest index,
+the greatest value in the list.

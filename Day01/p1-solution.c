@@ -25,7 +25,7 @@ int main(void) {
 
   int bigThree[3][3] = {0};
 
-  for (int i = 0; i < greatest; i++) {
+  for (int i = 0; i <= greatest; i++) {
     my_algo_o_algo(i, freq_arr[i], bigThree);
   }
 
