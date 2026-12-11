@@ -16,12 +16,15 @@ int main(void) {
   int i = 1;
 
   fscanf(input, "%c", &command);
+  fprintf(roygbv, "%c", loop[i]);
+  i++;
+  i %= 6;
+  fseek(roygbv, -1, SEEK_CUR);
   do {
-    fprintf(roygbv, "%c", loop[i]);
-    i++;
-    i %= 6;
-    fseek(roygbv, -1, SEEK_CUR);
     while (fscanf(roygbv, "%c", &end) == 1) {
+      printf("Current count: %d, current command: %c, current letter: %c, "
+             "current index: %d\n",
+             count, command, end, i);
       count++;
       fprintf(roygbv, "%c", loop[i]);
       i++;
@@ -32,9 +35,9 @@ int main(void) {
     }
     if (command != end)
       break;
-  } while (fscanf(input, "%c", &command) == 1);
+  } while (fscanf(input, " %c", &command) == 1);
   printf("Final count: %d", count);
   fclose(input);
   fclose(roygbv);
-  // remove("roygbv.txt");
+  remove("roygbv.txt");
 }
