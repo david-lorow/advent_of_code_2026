@@ -43,6 +43,8 @@ int main(void) {
   }
 
   printf("Final result: %d\n", final_result);
+  fclose(input);
+  free(freq_arr);
 }
 
 void my_algo_o_algo(int id, int freq, int bigThree[3][3]) {
